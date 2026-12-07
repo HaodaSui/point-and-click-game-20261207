@@ -1,0 +1,17 @@
+/* The Last Light of Marrow Bay — page chrome only. All game art is painted on canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #14100c; height: 100%; }
+body {
+  display: flex; align-items: center; justify-content: center;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#stage { width: min(1280px, 100vw); }
+#game {
+  display: block; width: 100%; height: auto;
+  background: #241a12; cursor: default;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.8);
+}
+#hint {
+  color: #8a7a63; text-align: center; font-size: 13px;
+  font-style: italic; padding: 8px 0 0; letter-spacing: 0.04em;
+}
